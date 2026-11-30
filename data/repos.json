@@ -1,7 +1,7 @@
 {
   "meta": {
     "schema_version": 1,
-    "generated_at": "2026-11-23T11:31:06.60969897Z",
+    "generated_at": "2026-11-30T12:39:46.820162629Z",
     "mode": "both",
     "count": 255
   },
@@ -46,7 +46,7 @@
       "name": "llm-course",
       "description": "Course to get into Large Language Models (LLMs) with roadmaps and Colab notebooks.",
       "language": "Jupyter Notebook",
-      "stars": 85185,
+      "stars": 85339,
       "summary": "",
       "type": "tutorial",
       "topics": [
@@ -165,6 +165,10 @@
         {
           "t": "2026-11-23T11:31:06.60969897Z",
           "stars": 85185
+        },
+        {
+          "t": "2026-11-30T12:39:46.820162629Z",
+          "stars": 85339
         }
       ]
     },
@@ -325,13 +329,13 @@
       "name": "ECC",
       "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
       "language": "JavaScript",
-      "stars": 309255,
+      "stars": 313317,
       "summary": "",
       "type": "guide",
       "topics": [
         "agent"
       ],
-      "pushed_at": "2026-11-23T04:55:48Z",
+      "pushed_at": "2026-11-30T04:56:54Z",
       "is_stale": false,
       "source": "search",
       "added_at": "2026-06-08T07:24:17.326865975Z",
@@ -436,6 +440,10 @@
         {
           "t": "2026-11-23T11:31:06.60969897Z",
           "stars": 309255
+        },
+        {
+          "t": "2026-11-30T12:39:46.820162629Z",
+          "stars": 313317
         }
       ]
     },
@@ -446,13 +454,13 @@
       "name": "hermes-agent",
       "description": "The agent that grows with you",
       "language": "Python",
-      "stars": 265554,
+      "stars": 267162,
       "summary": "",
       "type": "guide",
       "topics": [
         "agent"
       ],
-      "pushed_at": "2026-11-23T11:28:15Z",
+      "pushed_at": "2026-11-30T12:39:20Z",
       "is_stale": false,
       "source": "search",
       "added_at": "2026-06-08T07:24:17.326865975Z",
@@ -557,6 +565,10 @@
         {
           "t": "2026-11-23T11:31:06.60969897Z",
           "stars": 265554
+        },
+        {
+          "t": "2026-11-30T12:39:46.820162629Z",
+          "stars": 267162
         }
       ]
     },
@@ -567,14 +579,14 @@
       "name": "AutoGPT",
       "description": "AutoGPT is the vision of accessible AI for everyone, to use and to build on. Our mission is to provide the tools, so that you can focus on what matters.",
       "language": "Python",
-      "stars": 188151,
+      "stars": 188231,
       "summary": "",
       "type": "guide",
       "topics": [
         "multimodal",
         "llm"
       ],
-      "pushed_at": "2026-11-23T11:28:28Z",
+      "pushed_at": "2026-11-30T12:32:54Z",
       "is_stale": false,
       "source": "search",
       "added_at": "2026-06-08T07:24:17.326865975Z",
@@ -679,6 +691,10 @@
         {
           "t": "2026-11-23T11:31:06.60969897Z",
           "stars": 188151
+        },
+        {
+          "t": "2026-11-30T12:39:46.820162629Z",
+          "stars": 188231
         }
       ]
     },
@@ -687,15 +703,15 @@
       "url": "https://github.com/ollama/ollama",
       "owner": "ollama",
       "name": "ollama",
-      "description": "Get up and running with Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.",
+      "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.",
       "language": "Go",
-      "stars": 187908,
+      "stars": 188592,
       "summary": "",
       "type": "guide",
       "topics": [
         "llm"
       ],
-      "pushed_at": "2026-11-22T10:10:02Z",
+      "pushed_at": "2026-11-29T18:03:39Z",
       "is_stale": false,
       "source": "search",
       "added_at": "2026-06-08T07:24:17.326865975Z",
@@ -800,6 +816,10 @@
         {
           "t": "2026-11-23T11:31:06.60969897Z",
           "stars": 187908
+        },
+        {
+          "t": "2026-11-30T12:39:46.820162629Z",
+          "stars": 188592
         }
       ]
     },
@@ -810,7 +830,7 @@
       "name": "andrej-karpathy-skills",
       "description": "A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy's observations on LLM coding pitfalls.",
       "language": "",
-      "stars": 235209,
+      "stars": 237377,
       "summary": "",
       "type": "guide",
       "topics": [
@@ -921,6 +941,10 @@
         {
           "t": "2026-11-23T11:31:06.60969897Z",
           "stars": 235209
+        },
+        {
+          "t": "2026-11-30T12:39:46.820162629Z",
+          "stars": 237377
         }
       ]
     },
@@ -931,14 +955,14 @@
       "name": "prompts.chat",
       "description": "f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-host for your organization with complete privacy.",
       "language": "MDX",
-      "stars": 178311,
+      "stars": 178929,
       "summary": "",
       "type": "template",
       "topics": [
         "prompt",
         "llm"
       ],
-      "pushed_at": "2026-11-23T06:57:48Z",
+      "pushed_at": "2026-11-30T03:15:19Z",
       "is_stale": false,
       "source": "search",
       "added_at": "2026-06-08T07:24:17.326865975Z",
@@ -1043,6 +1067,10 @@
         {
           "t": "2026-11-23T11:31:06.60969897Z",
           "stars": 178311
+        },
+        {
+          "t": "2026-11-30T12:39:46.820162629Z",
+          "stars": 178929
         }
       ]
     },
@@ -1053,14 +1081,14 @@
       "name": "transformers",
       "description": "🤗 Transformers: the model-definition framework for state-of-the-art machine learning models in text, vision, audio, and multimodal models, for both inference and training. ",
       "language": "Python",
-      "stars": 169405,
+      "stars": 169421,
       "summary": "",
       "type": "tutorial",
       "topics": [
         "multimodal",
         "infra"
       ],
-      "pushed_at": "2026-11-23T11:27:48Z",
+      "pushed_at": "2026-11-30T12:03:29Z",
       "is_stale": false,
       "source": "search",
       "added_at": "2026-06-08T07:24:17.326865975Z",
@@ -1165,6 +1193,10 @@
         {
           "t": "2026-11-23T11:31:06.60969897Z",
           "stars": 169405
+        },
+        {
+          "t": "2026-11-30T12:39:46.820162629Z",
+          "stars": 169421
         }
       ]
     },
@@ -1175,13 +1207,13 @@
       "name": "dify",
       "description": "Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative workspace. Deploy on cloud, VPC, or self-hosted, so teams move from prototype to production without rebuilding the stack.",
       "language": "Python",
-      "stars": 161727,
+      "stars": 162156,
       "summary": "",
       "type": "guide",
       "topics": [
         "agent"
       ],
-      "pushed_at": "2026-11-23T11:26:02Z",
+      "pushed_at": "2026-11-30T12:00:25Z",
       "is_stale": false,
       "source": "search",
       "added_at": "2026-06-08T07:24:17.326865975Z",
@@ -1286,6 +1318,10 @@
         {
           "t": "2026-11-23T11:31:06.60969897Z",
           "stars": 161727
+        },
+        {
+          "t": "2026-11-30T12:39:46.820162629Z",
+          "stars": 162156
         }
       ]
     },
@@ -1296,13 +1332,13 @@
       "name": "open-webui",
       "description": "User-friendly AI Interface (Supports Ollama, OpenAI API, ...)",
       "language": "Svelte",
-      "stars": 159322,
+      "stars": 159868,
       "summary": "",
       "type": "guide",
       "topics": [
         "other"
       ],
-      "pushed_at": "2026-11-23T11:13:48Z",
+      "pushed_at": "2026-11-27T16:00:01Z",
       "is_stale": false,
       "source": "search",
       "added_at": "2026-06-08T07:24:17.326865975Z",
@@ -1407,6 +1443,10 @@
         {
           "t": "2026-11-23T11:31:06.60969897Z",
           "stars": 159322
+        },
+        {
+          "t": "2026-11-30T12:39:46.820162629Z",
+          "stars": 159868
         }
       ]
     },
@@ -1417,13 +1457,13 @@
       "name": "langchain",
       "description": "The agent engineering platform.",
       "language": "Python",
-      "stars": 149986,
+      "stars": 150182,
       "summary": "",
       "type": "guide",
       "topics": [
         "agent"
       ],
-      "pushed_at": "2026-11-23T08:20:50Z",
+      "pushed_at": "2026-11-30T08:21:22Z",
       "is_stale": false,
       "source": "search",
       "added_at": "2026-06-08T07:24:17.326865975Z",
@@ -1528,6 +1568,10 @@
         {
           "t": "2026-11-23T11:31:06.60969897Z",
           "stars": 149986
+        },
+        {
+          "t": "2026-11-30T12:39:46.820162629Z",
+          "stars": 150182
         }
       ]
     },
@@ -1538,14 +1582,14 @@
       "name": "llama.cpp",
       "description": "LLM inference in C/C++",
       "language": "C++",
-      "stars": 136174,
+      "stars": 136716,
       "summary": "",
       "type": "guide",
       "topics": [
         "infra",
         "llm"
       ],
-      "pushed_at": "2026-11-23T11:30:24Z",
+      "pushed_at": "2026-11-30T11:53:09Z",
       "is_stale": false,
       "source": "search",
       "added_at": "2026-06-08T07:24:17.326865975Z",
@@ -1650,6 +1694,10 @@
         {
           "t": "2026-11-23T11:31:06.60969897Z",
           "stars": 136174
+        },
+        {
+          "t": "2026-11-30T12:39:46.820162629Z",
+          "stars": 136716
         }
       ]
     },
@@ -1660,7 +1708,7 @@
       "name": "awesome-llm-apps",
       "description": "100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.",
       "language": "Python",
-      "stars": 145477,
+      "stars": 146332,
       "summary": "",
       "type": "guide",
       "topics": [
@@ -1668,7 +1716,7 @@
         "rag",
         "llm"
       ],
-      "pushed_at": "2026-11-18T05:25:32Z",
+      "pushed_at": "2026-11-29T20:52:57Z",
       "is_stale": false,
       "source": "search",
       "added_at": "2026-06-08T07:24:17.326865975Z",
@@ -1773,6 +1821,10 @@
         {
           "t": "2026-11-23T11:31:06.60969897Z",
           "stars": 145477
+        },
+        {
+          "t": "2026-11-30T12:39:46.820162629Z",
+          "stars": 146332
         }
       ]
     },
@@ -1781,15 +1833,15 @@
       "url": "https://github.com/browser-use/browser-use",
       "owner": "browser-use",
       "name": "browser-use",
-      "description": "Open-source Python library for AI browser agents, plus Browser Use Cloud: stealth browsers and a hosted agent API.",
+      "description": "Browser Use: open source browser agent infrastructure",
       "language": "Python",
-      "stars": 121813,
+      "stars": 122391,
       "summary": "",
       "type": "guide",
       "topics": [
         "agent"
       ],
-      "pushed_at": "2026-11-22T03:44:56Z",
+      "pushed_at": "2026-11-30T11:26:08Z",
       "is_stale": false,
       "source": "search",
       "added_at": "2026-06-08T07:24:17.326865975Z",
@@ -1894,6 +1946,10 @@
         {
           "t": "2026-11-23T11:31:06.60969897Z",
           "stars": 121813
+        },
+        {
+          "t": "2026-11-30T12:39:46.820162629Z",
+          "stars": 122391
         }
       ]
     },
@@ -1904,13 +1960,13 @@
       "name": "LLMs-from-scratch",
       "description": "Implement a ChatGPT-like LLM in PyTorch from scratch, step by step",
       "language": "Jupyter Notebook",
-      "stars": 108889,
+      "stars": 109335,
       "summary": "",
       "type": "tutorial",
       "topics": [
         "llm"
       ],
-      "pushed_at": "2026-11-22T13:25:27Z",
+      "pushed_at": "2026-11-26T15:25:17Z",
       "is_stale": false,
       "source": "search",
       "added_at": "2026-06-08T07:24:17.326865975Z",
@@ -2015,6 +2071,10 @@
         {
           "t": "2026-11-23T11:31:06.60969897Z",
           "stars": 108889
+        },
+        {
+          "t": "2026-11-30T12:39:46.820162629Z",
+          "stars": 109335
         }
       ]
     },
@@ -2023,16 +2083,16 @@
       "url": "https://github.com/TauricResearch/TradingAgents",
       "owner": "TauricResearch",
       "name": "TradingAgents",
-      "description": "TradingAgents: Multi-Agents LLM Financial Trading Framework",
-      "language": "Python",
-      "stars": 123555,
+      "description": "TradingAgents: Towards Agentic Finance Research",
+      "language": "TypeScript",
+      "stars": 124185,
       "summary": "",
       "type": "guide",
       "topics": [
         "agent",
         "llm"
       ],
-      "pushed_at": "2026-11-17T03:59:28Z",
+      "pushed_at": "2026-11-25T07:27:54Z",
       "is_stale": false,
       "source": "search",
       "added_at": "2026-06-08T07:24:17.326865975Z",
@@ -2137,6 +2197,10 @@
         {
           "t": "2026-11-23T11:31:06.60969897Z",
           "stars": 123555
+        },
+        {
+          "t": "2026-11-30T12:39:46.820162629Z",
+          "stars": 124185
         }
       ]
     },
@@ -2147,14 +2211,14 @@
       "name": "vllm",
       "description": "A high-throughput and memory-efficient inference and serving engine for LLMs",
       "language": "Python",
-      "stars": 97394,
+      "stars": 97886,
       "summary": "",
       "type": "guide",
       "topics": [
         "infra",
         "llm"
       ],
-      "pushed_at": "2026-11-23T11:25:31Z",
+      "pushed_at": "2026-11-30T12:30:27Z",
       "is_stale": false,
       "source": "search",
       "added_at": "2026-06-08T07:24:17.326865975Z",
@@ -2259,6 +2323,10 @@
         {
           "t": "2026-11-23T11:31:06.60969897Z",
           "stars": 97394
+        },
+        {
+          "t": "2026-11-30T12:39:46.820162629Z",
+          "stars": 97886
         }
       ]
     },
@@ -2377,14 +2445,14 @@
       "name": "MoneyPrinterTurbo",
       "description": "利用 AI 大模型和自动化工作流，根据主题或关键词一键生成高清短视频。Generate HD short videos from a topic or keyword with an automated AI workflow.",
       "language": "Python",
-      "stars": 145174,
+      "stars": 146773,
       "summary": "",
       "type": "guide",
       "topics": [
         "multimodal",
         "llm"
       ],
-      "pushed_at": "2026-11-23T06:26:42Z",
+      "pushed_at": "2026-11-30T06:25:32Z",
       "is_stale": false,
       "source": "search",
       "added_at": "2026-06-08T07:24:17.326865975Z",
@@ -2489,6 +2557,10 @@
         {
           "t": "2026-11-23T11:31:06.60969897Z",
           "stars": 145174
+        },
+        {
+          "t": "2026-11-30T12:39:46.820162629Z",
+          "stars": 146773
         }
       ]
     },
@@ -2499,7 +2571,7 @@
       "name": "PaddleOCR",
       "description": "Turn any PDF or image document into structured data for your AI. A powerful, lightweight OCR toolkit that bridges the gap between images/PDFs and LLMs. Supports 100+ languages.",
       "language": "Python",
-      "stars": 93066,
+      "stars": 93495,
       "summary": "",
       "type": "guide",
       "topics": [
@@ -2611,6 +2683,10 @@
         {
           "t": "2026-11-23T11:31:06.60969897Z",
           "stars": 93066
+        },
+        {
+          "t": "2026-11-30T12:39:46.820162629Z",
+          "stars": 93495
         }
       ]
     },
@@ -2621,7 +2697,7 @@
       "name": "gpt4all",
       "description": "GPT4All: Run Local LLMs on Any Device. Open-source and available for commercial use.",
       "language": "C++",
-      "stars": 77327,
+      "stars": 77335,
       "summary": "",
       "type": "guide",
       "topics": [
@@ -2732,6 +2808,10 @@
         {
           "t": "2026-11-23T11:31:06.60969897Z",
           "stars": 77327
+        },
+        {
+          "t": "2026-11-30T12:39:46.820162629Z",
+          "stars": 77335
         }
       ]
     },
@@ -2742,14 +2822,14 @@
       "name": "LlamaFactory",
       "description": "Unified Efficient Fine-Tuning of 100+ LLMs & VLMs (ACL 2024)",
       "language": "Python",
-      "stars": 76234,
+      "stars": 76326,
       "summary": "",
       "type": "guide",
       "topics": [
         "multimodal",
         "llm"
       ],
-      "pushed_at": "2026-11-23T08:41:27Z",
+      "pushed_at": "2026-11-28T06:26:36Z",
       "is_stale": false,
       "source": "search",
       "added_at": "2026-06-08T07:24:17.326865975Z",
@@ -2854,6 +2934,10 @@
         {
           "t": "2026-11-23T11:31:06.60969897Z",
           "stars": 76234
+        },
+        {
+          "t": "2026-11-30T12:39:46.820162629Z",
+          "stars": 76326
         }
       ]
     },
@@ -2864,7 +2948,7 @@
       "name": "gpt_academic",
       "description": "为GPT/GLM等LLM大语言模型提供实用化交互接口，特别优化论文阅读/润色/写作体验，模块化设计，支持自定义快捷按钮&函数插件，支持Python和C++等项目剖析&自译解功能，PDF/LaTex论文翻译&总结功能，支持并行问询多种LLM模型，支持chatglm3等本地模型。接入通义千问, deepseekcoder, 讯飞星火, 文心一言, llama2, rwkv, claude2, moss等。",
       "language": "Python",
-      "stars": 71715,
+      "stars": 71741,
       "summary": "",
       "type": "guide",
       "topics": [
@@ -2975,6 +3059,10 @@
         {
           "t": "2026-11-23T11:31:06.60969897Z",
           "stars": 71715
+        },
+        {
+          "t": "2026-11-30T12:39:46.820162629Z",
+          "stars": 71741
         }
       ]
     },
@@ -2985,7 +3073,7 @@
       "name": "deer-flow",
       "description": "An open-source long-horizon SuperAgent harness that researches, codes, and creates. With the help of sandboxes, memories, tools, skill, subagents and message gateway, it handles different levels of tasks that could take minutes to hours.",
       "language": "Python",
-      "stars": 85645,
+      "stars": 85992,
       "summary": "",
       "type": "guide",
       "topics": [
@@ -2993,7 +3081,7 @@
         "rag",
         "infra"
       ],
-      "pushed_at": "2026-11-23T08:02:50Z",
+      "pushed_at": "2026-11-30T12:10:07Z",
       "is_stale": false,
       "source": "search",
       "added_at": "2026-06-08T07:24:17.326865975Z",
@@ -3098,6 +3186,10 @@
         {
           "t": "2026-11-23T11:31:06.60969897Z",
           "stars": 85645
+        },
+        {
+          "t": "2026-11-30T12:39:46.820162629Z",
+          "stars": 85992
         }
       ]
     },
@@ -3108,13 +3200,13 @@
       "name": "caveman",
       "description": "why use many token when few token do trick. Skill + local proxy for coding agents: shorter answers, smaller tool output, every original recoverable.",
       "language": "Go",
-      "stars": 122281,
+      "stars": 123832,
       "summary": "",
       "type": "guide",
       "topics": [
         "other"
       ],
-      "pushed_at": "2026-11-23T05:09:14Z",
+      "pushed_at": "2026-11-30T06:19:05Z",
       "is_stale": false,
       "source": "search",
       "added_at": "2026-06-08T07:24:17.326865975Z",
@@ -3219,6 +3311,10 @@
         {
           "t": "2026-11-23T11:31:06.60969897Z",
           "stars": 122281
+        },
+        {
+          "t": "2026-11-30T12:39:46.820162629Z",
+          "stars": 123832
         }
       ]
     },
@@ -3229,7 +3325,7 @@
       "name": "MetaGPT",
       "description": "🌟 The Multi-Agent Framework: First AI Software Company, Towards Natural Language Programming",
       "language": "Python",
-      "stars": 71427,
+      "stars": 71528,
       "summary": "",
       "type": "guide",
       "topics": [
@@ -3341,6 +3437,10 @@
         {
           "t": "2026-11-23T11:31:06.60969897Z",
           "stars": 71427
+        },
+        {
+          "t": "2026-11-30T12:39:46.820162629Z",
+          "stars": 71528
         }
       ]
     },
@@ -3351,13 +3451,13 @@
       "name": "crawl4ai",
       "description": "Official Crawl4AI Cloud: a hosted web scraping, extraction, and search API for AI agents. Free API key, 1,000 credits a month, no card. Fully open source: this repo is the Apache-2.0 crawler that powers it, and you can self-host it.",
       "language": "Python",
-      "stars": 87705,
+      "stars": 88165,
       "summary": "",
       "type": "guide",
       "topics": [
         "llm"
       ],
-      "pushed_at": "2026-11-23T06:00:27Z",
+      "pushed_at": "2026-11-30T11:27:36Z",
       "is_stale": false,
       "source": "search",
       "added_at": "2026-06-08T07:24:17.326865975Z",
@@ -3462,6 +3562,10 @@
         {
           "t": "2026-11-23T11:31:06.60969897Z",
           "stars": 87705
+        },
+        {
+          "t": "2026-11-30T12:39:46.820162629Z",
+          "stars": 88165
         }
       ]
     },
@@ -3472,14 +3576,14 @@
       "name": "MinerU",
       "description": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
       "language": "Python",
-      "stars": 84190,
+      "stars": 84539,
       "summary": "",
       "type": "guide",
       "topics": [
         "agent",
         "llm"
       ],
-      "pushed_at": "2026-11-22T18:08:38Z",
+      "pushed_at": "2026-11-30T10:13:49Z",
       "is_stale": false,
       "source": "search",
       "added_at": "2026-06-08T07:24:17.326865975Z",
@@ -3584,6 +3688,10 @@
         {
           "t": "2026-11-23T11:31:06.60969897Z",
           "stars": 84190
+        },
+        {
+          "t": "2026-11-30T12:39:46.820162629Z",
+          "stars": 84539
         }
       ]
     },
@@ -3594,13 +3702,13 @@
       "name": "unsloth",
       "description": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen3.8, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
       "language": "Python",
-      "stars": 80032,
+      "stars": 80537,
       "summary": "",
       "type": "guide",
       "topics": [
         "llm"
       ],
-      "pushed_at": "2026-11-23T11:28:35Z",
+      "pushed_at": "2026-11-30T12:36:02Z",
       "is_stale": false,
       "source": "search",
       "added_at": "2026-06-08T07:24:17.326865975Z",
@@ -3705,6 +3813,10 @@
         {
           "t": "2026-11-23T11:31:06.60969897Z",
           "stars": 80032
+        },
+        {
+          "t": "2026-11-30T12:39:46.820162629Z",
+          "stars": 80537
         }
       ]
     },
@@ -3715,7 +3827,7 @@
       "name": "learn-claude-code",
       "description": "Bash is all you need -  A nano claude code–like 「agent harness」, built from 0 to 1",
       "language": "Python",
-      "stars": 80786,
+      "stars": 81097,
       "summary": "",
       "type": "tutorial",
       "topics": [
@@ -3826,6 +3938,10 @@
         {
           "t": "2026-11-23T11:31:06.60969897Z",
           "stars": 80786
+        },
+        {
+          "t": "2026-11-30T12:39:46.820162629Z",
+          "stars": 81097
         }
       ]
     },
@@ -3836,14 +3952,14 @@
       "name": "pathway",
       "description": "Python ETL framework for stream processing, real-time analytics, LLM pipelines, and RAG.",
       "language": "Python",
-      "stars": 61964,
+      "stars": 61943,
       "summary": "",
       "type": "guide",
       "topics": [
         "rag",
         "llm"
       ],
-      "pushed_at": "2026-11-23T06:34:44Z",
+      "pushed_at": "2026-11-30T06:25:59Z",
       "is_stale": false,
       "source": "search",
       "added_at": "2026-06-08T07:24:17.326865975Z",
@@ -3948,6 +4064,10 @@
         {
           "t": "2026-11-23T11:31:06.60969897Z",
           "stars": 61964
+        },
+        {
+          "t": "2026-11-30T12:39:46.820162629Z",
+          "stars": 61943
         }
       ]
     },
@@ -3958,14 +4078,14 @@
       "name": "anything-llm",
       "description": "Stop renting your intelligence. Own it with AnythingLLM. Everything you need for a powerful local-first agent experience ",
       "language": "JavaScript",
-      "stars": 68534,
+      "stars": 68783,
       "summary": "",
       "type": "guide",
       "topics": [
         "agent",
         "llm"
       ],
-      "pushed_at": "2026-11-21T01:33:41Z",
+      "pushed_at": "2026-11-24T21:12:02Z",
       "is_stale": false,
       "source": "search",
       "added_at": "2026-06-08T07:24:17.326865975Z",
@@ -4070,6 +4190,10 @@
         {
           "t": "2026-11-23T11:31:06.60969897Z",
           "stars": 68534
+        },
+        {
+          "t": "2026-11-30T12:39:46.820162629Z",
+          "stars": 68783
         }
       ]
     },
@@ -4080,7 +4204,7 @@
       "name": "pi",
       "description": "AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI",
       "language": "TypeScript",
-      "stars": 123452,
+      "stars": 124842,
       "summary": "",
       "type": "guide",
       "topics": [
@@ -4088,7 +4212,7 @@
         "ai-coding",
         "llm"
       ],
-      "pushed_at": "2026-11-23T11:29:36Z",
+      "pushed_at": "2026-11-30T11:46:01Z",
       "is_stale": false,
       "source": "search",
       "added_at": "2026-06-08T07:24:17.326865975Z",
@@ -4193,6 +4317,10 @@
         {
           "t": "2026-11-23T11:31:06.60969897Z",
           "stars": 123452
+        },
+        {
+          "t": "2026-11-30T12:39:46.820162629Z",
+          "stars": 124842
         }
       ]
     },
@@ -4203,14 +4331,14 @@
       "name": "rtk",
       "description": "CLI proxy that reduces LLM token consumption by 60-90% on common dev commands. Single Rust binary, zero dependencies",
       "language": "Rust",
-      "stars": 87544,
+      "stars": 88276,
       "summary": "",
       "type": "guide",
       "topics": [
         "infra",
         "llm"
       ],
-      "pushed_at": "2026-11-23T10:57:27Z",
+      "pushed_at": "2026-11-30T12:34:21Z",
       "is_stale": false,
       "source": "search",
       "added_at": "2026-06-08T07:24:17.326865975Z",
@@ -4315,6 +4443,10 @@
         {
           "t": "2026-11-23T11:31:06.60969897Z",
           "stars": 87544
+        },
+        {
+          "t": "2026-11-30T12:39:46.820162629Z",
+          "stars": 88276
         }
       ]
     },
@@ -4422,14 +4554,14 @@
       "owner": "sansan0",
       "name": "TrendRadar",
       "description": "⭐AI-driven public opinion & trend monitor with multi-platform aggregation, RSS, web search, MCP & smart alerts.🎯 告别信息过载，你的 AI     舆情监控助手与热点筛选工具！聚合多平台热点 + RSS 订阅 + 定时联网搜索，支持关键词与 AI 智能筛选。AI 翻译 + AI 分析简报直推手机，支持接入 MCP     架构，赋能 AI 自然语言对话分析、实时检索、情感洞察与趋势预测。支持 Docker，数据本地/云端自持。集成微信/飞书/钉钉/Telegram/邮件/ntfy/Bark/Slack     等渠道智能推送。",
-      "language": "Python",
-      "stars": 63821,
+      "language": "TypeScript",
+      "stars": 63969,
       "summary": "",
       "type": "guide",
       "topics": [
         "other"
       ],
-      "pushed_at": "2026-11-21T06:19:01Z",
+      "pushed_at": "2026-11-29T13:23:53Z",
       "is_stale": false,
       "source": "search",
       "added_at": "2026-06-08T07:24:17.326865975Z",
@@ -4534,6 +4666,10 @@
         {
           "t": "2026-11-23T11:31:06.60969897Z",
           "stars": 63821
+        },
+        {
+          "t": "2026-11-30T12:39:46.820162629Z",
+          "stars": 63969
         }
       ]
     },
@@ -4544,13 +4680,13 @@
       "name": "mem0",
       "description": "The Memory Layer for AI Agents - Drop-in memory infrastructure for AI agents and apps. Context that persists. Built for production.",
       "language": "Python",
-      "stars": 69367,
+      "stars": 69662,
       "summary": "",
       "type": "guide",
       "topics": [
         "agent"
       ],
-      "pushed_at": "2026-11-23T10:36:02Z",
+      "pushed_at": "2026-11-27T15:43:44Z",
       "is_stale": false,
       "source": "search",
       "added_at": "2026-06-08T07:24:17.326865975Z",
@@ -4655,6 +4791,10 @@
         {
           "t": "2026-11-23T11:31:06.60969897Z",
           "stars": 69367
+        },
+        {
+          "t": "2026-11-30T12:39:46.820162629Z",
+          "stars": 69662
         }
       ]
     },
@@ -4665,7 +4805,7 @@
       "name": "hello-agents",
       "description": "📚 《从零开始构建智能体》——从零开始的智能体原理与实践教程",
       "language": "Python",
-      "stars": 87707,
+      "stars": 88271,
       "summary": "",
       "type": "guide",
       "topics": [
@@ -4776,6 +4916,10 @@
         {
           "t": "2026-11-23T11:31:06.60969897Z",
           "stars": 87707
+        },
+        {
+          "t": "2026-11-30T12:39:46.820162629Z",
+          "stars": 88271
         }
       ]
     },
@@ -4786,13 +4930,13 @@
       "name": "context7",
       "description": "Context7 Platform -- Up-to-date docs for AI agents",
       "language": "TypeScript",
-      "stars": 65313,
+      "stars": 65682,
       "summary": "",
       "type": "guide",
       "topics": [
         "llm"
       ],
-      "pushed_at": "2026-11-23T11:10:30Z",
+      "pushed_at": "2026-11-28T20:11:19Z",
       "is_stale": false,
       "source": "search",
       "added_at": "2026-06-08T07:24:17.326865975Z",
@@ -4897,6 +5041,10 @@
         {
           "t": "2026-11-23T11:31:06.60969897Z",
           "stars": 65313
+        },
+        {
+          "t": "2026-11-30T12:39:46.820162629Z",
+          "stars": 65682
         }
       ]
     },
@@ -4907,13 +5055,13 @@
       "name": "mempalace",
       "description": "The best-benchmarked open-source AI memory system. And it's free.",
       "language": "Python",
-      "stars": 60669,
+      "stars": 60763,
       "summary": "",
       "type": "guide",
       "topics": [
         "eval"
       ],
-      "pushed_at": "2026-11-22T05:04:04Z",
+      "pushed_at": "2026-11-27T07:54:20Z",
       "is_stale": false,
       "source": "search",
       "added_at": "2026-06-08T07:24:17.326865975Z",
@@ -5018,6 +5166,10 @@
         {
           "t": "2026-11-23T11:31:06.60969897Z",
           "stars": 60669
+        },
+        {
+          "t": "2026-11-30T12:39:46.820162629Z",
+          "stars": 60763
         }
       ]
     },
@@ -5028,13 +5180,13 @@
       "name": "minimind",
       "description": "🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.",
       "language": "Python",
-      "stars": 69170,
+      "stars": 73426,
       "summary": "",
       "type": "tutorial",
       "topics": [
         "llm"
       ],
-      "pushed_at": "2026-11-23T04:01:07Z",
+      "pushed_at": "2026-11-26T08:55:11Z",
       "is_stale": false,
       "source": "search",
       "added_at": "2026-06-08T07:24:17.326865975Z",
@@ -5139,6 +5291,10 @@
         {
           "t": "2026-11-23T11:31:06.60969897Z",
           "stars": 69170
+        },
+        {
+          "t": "2026-11-30T12:39:46.820162629Z",
+          "stars": 73426
         }
       ]
     },
@@ -5149,13 +5305,13 @@
       "name": "llama_index",
       "description": "LlamaIndex is the document processing platform for AI",
       "language": "Python",
-      "stars": 52990,
+      "stars": 53084,
       "summary": "",
       "type": "guide",
       "topics": [
         "agent"
       ],
-      "pushed_at": "2026-11-20T00:46:38Z",
+      "pushed_at": "2026-11-26T17:46:19Z",
       "is_stale": false,
       "source": "search",
       "added_at": "2026-06-08T07:24:17.326865975Z",
@@ -5260,6 +5416,10 @@
         {
           "t": "2026-11-23T11:31:06.60969897Z",
           "stars": 52990
+        },
+        {
+          "t": "2026-11-30T12:39:46.820162629Z",
+          "stars": 53084
         }
       ]
     },
@@ -5270,7 +5430,7 @@
       "name": "litellm",
       "description": "The fastest, litest AI Gateway. Rust core with Python SDK. Call 100+ LLM APIs in OpenAI (or native) format with cost tracking, guardrails, load balancing, and logging [Bedrock, Azure, OpenAI, Anthropic, OpenAI, VertexAI, vLLM, Nvidia NIM]",
       "language": "Python",
-      "stars": 63751,
+      "stars": 64176,
       "summary": "",
       "type": "guide",
       "topics": [
@@ -5278,7 +5438,7 @@
         "infra",
         "llm"
       ],
-      "pushed_at": "2026-11-23T11:26:01Z",
+      "pushed_at": "2026-11-30T12:28:14Z",
       "is_stale": false,
       "source": "search",
       "added_at": "2026-06-08T07:24:17.326865975Z",
@@ -5383,6 +5543,10 @@
         {
           "t": "2026-11-23T11:31:06.60969897Z",
           "stars": 63751
+        },
+        {
+          "t": "2026-11-30T12:39:46.820162629Z",
+          "stars": 64176
         }
       ]
     },
@@ -5393,14 +5557,14 @@
       "name": "goose",
       "description": "an open source, extensible AI agent that goes beyond code suggestions - install, execute, edit, and test with any LLM",
       "language": "Rust",
-      "stars": 56890,
+      "stars": 57157,
       "summary": "",
       "type": "guide",
       "topics": [
         "agent",
         "llm"
       ],
-      "pushed_at": "2026-11-23T09:10:38Z",
+      "pushed_at": "2026-11-30T09:46:18Z",
       "is_stale": false,
       "source": "search",
       "added_at": "2026-06-08T07:24:17.326865975Z",
@@ -5505,6 +5669,10 @@
         {
           "t": "2026-11-23T11:31:06.60969897Z",
           "stars": 56890
+        },
+        {
+          "t": "2026-11-30T12:39:46.820162629Z",
+          "stars": 57157
         }
       ]
     },
@@ -5515,7 +5683,7 @@
       "name": "textgen",
       "description": "Open-source desktop app for local LLMs. Text, vision, tool-calling, OpenAI/Anthropic-compatible API. 100% private.",
       "language": "Python",
-      "stars": 47740,
+      "stars": 47756,
       "summary": "",
       "type": "guide",
       "topics": [
@@ -5627,6 +5795,10 @@
         {
           "t": "2026-11-23T11:31:06.60969897Z",
           "stars": 47740
+        },
+        {
+          "t": "2026-11-30T12:39:46.820162629Z",
+          "stars": 47756
         }
       ]
     },
@@ -5637,14 +5809,14 @@
       "name": "cherry-studio",
       "description": "Your AI workspace for models, agents, and productivity.",
       "language": "TypeScript",
-      "stars": 53779,
+      "stars": 53992,
       "summary": "",
       "type": "guide",
       "topics": [
         "agent",
         "llm"
       ],
-      "pushed_at": "2026-11-23T11:29:40Z",
+      "pushed_at": "2026-11-30T12:38:06Z",
       "is_stale": false,
       "source": "search",
       "added_at": "2026-06-08T07:24:17.326865975Z",
@@ -5749,6 +5921,10 @@
         {
           "t": "2026-11-23T11:31:06.60969897Z",
           "stars": 53779
+        },
+        {
+          "t": "2026-11-30T12:39:46.820162629Z",
+          "stars": 53992
         }
       ]
     },
@@ -5759,14 +5935,14 @@
       "name": "LocalAI",
       "description": "LocalAI is the open-source AI engine. Run any model - LLMs, vision, voice, image, video - on any hardware. No GPU required.",
       "language": "Go",
-      "stars": 50510,
+      "stars": 50628,
       "summary": "",
       "type": "guide",
       "topics": [
         "multimodal",
         "llm"
       ],
-      "pushed_at": "2026-11-23T11:27:25Z",
+      "pushed_at": "2026-11-30T12:21:05Z",
       "is_stale": false,
       "source": "search",
       "added_at": "2026-06-08T07:24:17.326865975Z",
@@ -5871,6 +6047,10 @@
         {
           "t": "2026-11-23T11:31:06.60969897Z",
           "stars": 50510
+        },
+        {
+          "t": "2026-11-30T12:39:46.820162629Z",
+          "stars": 50628
         }
       ]
     },
@@ -5881,7 +6061,7 @@
       "name": "JeecgBoot",
       "description": "一款免费开源的 AI 低代码平台，也是 AI 时代构建复杂业务系统的开源基座！权限、多租户、工作流、报表、大屏、AI 知识库等通用能力开箱即用，AI 只需生成业务差异部分。AI Skills 一句话生成完整系统——建表、前后端代码、菜单权限、BPM 流程、表单、报表、大屏全自动。内置 AI 应用平台（聊天、知识库、流程编排、MCP），兼容主流大模型",
       "language": "Java",
-      "stars": 48589,
+      "stars": 48678,
       "summary": "",
       "type": "guide",
       "topics": [
@@ -5992,6 +6172,10 @@
         {
           "t": "2026-11-23T11:31:06.60969897Z",
           "stars": 48589
+        },
+        {
+          "t": "2026-11-30T12:39:46.820162629Z",
+          "stars": 48678
         }
       ]
     },
@@ -6002,13 +6186,13 @@
       "name": "awesome-claude-code",
       "description": "A hand-picked collection of the finest of resources for the most awesome of agents, Claude Code, the undisputed champion of coding companions, from the unstoppable team at Anthropic PBC (no affiliation). A delectable showcase of top tier skills, ambidextrous agents, scintillating status lines, top notch developer tooling, and also we have plugins",
       "language": "Python",
-      "stars": 58644,
+      "stars": 59089,
       "summary": "",
       "type": "guide",
       "topics": [
         "agent"
       ],
-      "pushed_at": "2026-11-23T09:09:29Z",
+      "pushed_at": "2026-11-30T12:09:50Z",
       "is_stale": false,
       "source": "search",
       "added_at": "2026-06-08T07:24:17.326865975Z",
@@ -6113,6 +6297,10 @@
         {
           "t": "2026-11-23T11:31:06.60969897Z",
           "stars": 58644
+        },
+        {
+          "t": "2026-11-30T12:39:46.820162629Z",
+          "stars": 59089
         }
       ]
     },
@@ -6123,14 +6311,14 @@
       "name": "CowAgent",
       "description": "Open-source personal AI assistant & Agent Harness. Plans tasks, runs tools and skills, self-evolves with memory and knowledge. Multi-agent, multi-model, multi-channel. Lightweight, extensible, one-line install.",
       "language": "Python",
-      "stars": 48046,
+      "stars": 48142,
       "summary": "",
       "type": "guide",
       "topics": [
         "agent",
         "llm"
       ],
-      "pushed_at": "2026-11-23T10:22:27Z",
+      "pushed_at": "2026-11-30T10:13:01Z",
       "is_stale": false,
       "source": "search",
       "added_at": "2026-06-08T07:24:17.326865975Z",
@@ -6235,6 +6423,10 @@
         {
           "t": "2026-11-23T11:31:06.60969897Z",
           "stars": 48046
+        },
+        {
+          "t": "2026-11-30T12:39:46.820162629Z",
+          "stars": 48142
         }
       ]
     },
@@ -6245,13 +6437,13 @@
       "name": "milvus",
       "description": "Milvus is a high-performance, cloud-native vector database built for scalable vector ANN search",
       "language": "Go",
-      "stars": 46723,
+      "stars": 46763,
       "summary": "",
       "type": "guide",
       "topics": [
         "rag"
       ],
-      "pushed_at": "2026-11-23T11:08:09Z",
+      "pushed_at": "2026-11-30T12:37:58Z",
       "is_stale": false,
       "source": "search",
       "added_at": "2026-06-08T07:24:17.326865975Z",
@@ -6356,6 +6548,10 @@
         {
           "t": "2026-11-23T11:31:06.60969897Z",
           "stars": 46723
+        },
+        {
+          "t": "2026-11-30T12:39:46.820162629Z",
+          "stars": 46763
         }
       ]
     },
@@ -6419,7 +6615,7 @@
       "name": "jan",
       "description": "Jan is an open source alternative to ChatGPT that runs 100% offline on your computer.",
       "language": "Rust",
-      "stars": 46043,
+      "stars": 46298,
       "summary": "",
       "type": "guide",
       "topics": [
@@ -6530,6 +6726,10 @@
         {
           "t": "2026-11-23T11:31:06.60969897Z",
           "stars": 46043
+        },
+        {
+          "t": "2026-11-30T12:39:46.820162629Z",
+          "stars": 46298
         }
       ]
     },
@@ -6540,13 +6740,13 @@
       "name": "ray",
       "description": "Ray is an AI compute engine. Ray consists of a core distributed runtime and a set of AI Libraries for accelerating ML workloads.",
       "language": "Python",
-      "stars": 44368,
+      "stars": 44414,
       "summary": "",
       "type": "guide",
       "topics": [
         "other"
       ],
-      "pushed_at": "2026-11-23T11:13:51Z",
+      "pushed_at": "2026-11-30T10:07:51Z",
       "is_stale": false,
       "source": "search",
       "added_at": "2026-06-08T07:24:17.326865975Z",
@@ -6651,6 +6851,10 @@
         {
           "t": "2026-11-23T11:31:06.60969897Z",
           "stars": 44368
+        },
+        {
+          "t": "2026-11-30T12:39:46.820162629Z",
+          "stars": 44414
         }
       ]
     },
@@ -6661,7 +6865,7 @@
       "name": "system_prompts_leaks",
       "description": "Leaked system prompts of ChatGPT, Claude, Gemini and more. The hidden system prompt of every popular chatbot, in full, every version since May 2025. Also Anthropic Claude Code, OpenAI Codex, Google Antigravity, xAI Grok, Meta Muse, Moonshot Kimi, Alibaba Qwen, Z.ai GLM ZCode, MiniMax, Cursor, Perplexity, DeepSeek and 30+ others. Updated daily.",
       "language": "Python",
-      "stars": 72479,
+      "stars": 73764,
       "summary": "",
       "type": "template",
       "topics": [
@@ -6669,7 +6873,7 @@
         "prompt",
         "llm"
       ],
-      "pushed_at": "2026-11-20T23:41:22Z",
+      "pushed_at": "2026-11-29T01:44:55Z",
       "is_stale": false,
       "source": "search",
       "added_at": "2026-06-08T07:24:17.326865975Z",
@@ -6774,6 +6978,10 @@
         {
           "t": "2026-11-23T11:31:06.60969897Z",
           "stars": 72479
+        },
+        {
+          "t": "2026-11-30T12:39:46.820162629Z",
+          "stars": 73764
         }
       ]
     },
@@ -6784,13 +6992,13 @@
       "name": "daily_stock_analysis",
       "description": "LLM 驱动的多市场股票智能分析系统：多源行情、实时新闻、决策看板与自动推送，支持零成本定时运行。  LLM-powered multi-market stock analysis system with multi-source market data, real-time news, decision dashboard, automated notifications, and cost-free scheduled runs.",
       "language": "Python",
-      "stars": 73832,
+      "stars": 75449,
       "summary": "",
       "type": "guide",
       "topics": [
         "llm"
       ],
-      "pushed_at": "2026-11-23T09:25:49Z",
+      "pushed_at": "2026-11-30T12:27:38Z",
       "is_stale": false,
       "source": "search",
       "added_at": "2026-06-08T07:24:17.326865975Z",
@@ -6895,6 +7103,10 @@
         {
           "t": "2026-11-23T11:31:06.60969897Z",
           "stars": 73832
+        },
+        {
+          "t": "2026-11-30T12:39:46.820162629Z",
+          "stars": 75449
         }
       ]
     },
@@ -6905,7 +7117,7 @@
       "name": "dive-into-llms",
       "description": "《动手学大模型Dive into LLMs》系列编程实践教程",
       "language": "Jupyter Notebook",
-      "stars": 61104,
+      "stars": 61613,
       "summary": "",
       "type": "guide",
       "topics": [
@@ -7016,6 +7228,10 @@
         {
           "t": "2026-11-23T11:31:06.60969897Z",
           "stars": 61104
+        },
+        {
+          "t": "2026-11-30T12:39:46.820162629Z",
+          "stars": 61613
         }
       ]
     },
@@ -7026,7 +7242,7 @@
       "name": "ChatTTS",
       "description": "A generative speech model for daily dialogue.",
       "language": "Python",
-      "stars": 40036,
+      "stars": 40050,
       "summary": "",
       "type": "guide",
       "topics": [
@@ -7137,6 +7353,10 @@
         {
           "t": "2026-11-23T11:31:06.60969897Z",
           "stars": 40036
+        },
+        {
+          "t": "2026-11-30T12:39:46.820162629Z",
+          "stars": 40050
         }
       ]
     },
@@ -7147,7 +7367,7 @@
       "name": "BitNet",
       "description": "Official inference framework for 1-bit LLMs",
       "language": "C++",
-      "stars": 42434,
+      "stars": 42549,
       "summary": "",
       "type": "guide",
       "topics": [
@@ -7259,6 +7479,10 @@
         {
           "t": "2026-11-23T11:31:06.60969897Z",
           "stars": 42434
+        },
+        {
+          "t": "2026-11-30T12:39:46.820162629Z",
+          "stars": 42549
         }
       ]
     },
@@ -7343,7 +7567,7 @@
       "name": "Langchain-Chatchat",
       "description": "Langchain-Chatchat（原Langchain-ChatGLM）基于 Langchain 与 ChatGLM, Qwen 与 Llama 等语言模型的 RAG 与 Agent 应用 | Langchain-Chatchat (formerly langchain-ChatGLM), local knowledge based LLM (like ChatGLM, Qwen and Llama) RAG and Agent app with langchain ",
       "language": "Python",
-      "stars": 38710,
+      "stars": 38711,
       "summary": "",
       "type": "guide",
       "topics": [
@@ -7456,6 +7680,10 @@
         {
           "t": "2026-11-23T11:31:06.60969897Z",
           "stars": 38710
+        },
+        {
+          "t": "2026-11-30T12:39:46.820162629Z",
+          "stars": 38711
         }
       ]
     },
@@ -7466,14 +7694,14 @@
       "name": "new-api",
       "description": "Open-source AI gateway. Self-hosted LLM gateway with OpenAI-, Claude- and Gemini-compatible APIs, model routing, access control, usage tracking and cost accounting.",
       "language": "Go",
-      "stars": 52388,
+      "stars": 52775,
       "summary": "",
       "type": "guide",
       "topics": [
         "infra",
         "llm"
       ],
-      "pushed_at": "2026-11-22T19:22:21Z",
+      "pushed_at": "2026-11-27T17:33:10Z",
       "is_stale": false,
       "source": "search",
       "added_at": "2026-06-08T07:24:17.326865975Z",
@@ -7578,6 +7806,10 @@
         {
           "t": "2026-11-23T11:31:06.60969897Z",
           "stars": 52388
+        },
+        {
+          "t": "2026-11-30T12:39:46.820162629Z",
+          "stars": 52775
         }
       ]
     },
@@ -7654,7 +7886,7 @@
       "name": "LLM101n",
       "description": "LLM101n: Let's build a Storyteller",
       "language": "",
-      "stars": 37483,
+      "stars": 37489,
       "summary": "",
       "type": "tutorial",
       "topics": [
@@ -7765,6 +7997,10 @@
         {
           "t": "2026-11-23T11:31:06.60969897Z",
           "stars": 37483
+        },
+        {
+          "t": "2026-11-30T12:39:46.820162629Z",
+          "stars": 37489
         }
       ]
     },
@@ -7775,13 +8011,13 @@
       "name": "langextract",
       "description": "A Python library for extracting structured information from unstructured text using LLMs with precise source grounding and interactive visualization.",
       "language": "Python",
-      "stars": 39348,
+      "stars": 39409,
       "summary": "",
       "type": "guide",
       "topics": [
         "llm"
       ],
-      "pushed_at": "2026-11-23T08:42:17Z",
+      "pushed_at": "2026-11-29T18:09:50Z",
       "is_stale": false,
       "source": "search",
       "added_at": "2026-06-08T07:24:17.326865975Z",
@@ -7886,6 +8122,10 @@
         {
           "t": "2026-11-23T11:31:06.60969897Z",
           "stars": 39348
+        },
+        {
+          "t": "2026-11-30T12:39:46.820162629Z",
+          "stars": 39409
         }
       ]
     },
@@ -7896,14 +8136,14 @@
       "name": "LightRAG",
       "description": "[EMNLP2025] LightRAG: Simple and Fast Retrieval-Augmented Generation",
       "language": "Python",
-      "stars": 40828,
+      "stars": 40956,
       "summary": "",
       "type": "guide",
       "topics": [
         "rag",
         "eval"
       ],
-      "pushed_at": "2026-11-23T10:55:29Z",
+      "pushed_at": "2026-11-30T12:37:37Z",
       "is_stale": false,
       "source": "search",
       "added_at": "2026-06-08T07:24:17.326865975Z",
@@ -8008,6 +8248,10 @@
         {
           "t": "2026-11-23T11:31:06.60969897Z",
           "stars": 40828
+        },
+        {
+          "t": "2026-11-30T12:39:46.820162629Z",
+          "stars": 40956
         }
       ]
     },
@@ -8133,7 +8377,7 @@
       "name": "ai-engineering-hub",
       "description": "In-depth tutorials on LLMs, RAGs and real-world AI agent applications.",
       "language": "Jupyter Notebook",
-      "stars": 42077,
+      "stars": 42195,
       "summary": "",
       "type": "tutorial",
       "topics": [
@@ -8246,6 +8490,10 @@
         {
           "t": "2026-11-23T11:31:06.60969897Z",
           "stars": 42077
+        },
+        {
+          "t": "2026-11-30T12:39:46.820162629Z",
+          "stars": 42195
         }
       ]
     },
@@ -8256,7 +8504,7 @@
       "name": "khoj",
       "description": "Your AI second brain. Self-hostable. Get answers from the web or your docs. Build custom agents, schedule automations, do deep research. Turn any online or local LLM into your personal, autonomous AI (gpt, claude, gemini, llama, qwen, mistral). Get started - free.",
       "language": "Python",
-      "stars": 38215,
+      "stars": 38294,
       "summary": "",
       "type": "guide",
       "topics": [
@@ -8368,6 +8616,10 @@
         {
           "t": "2026-11-23T11:31:06.60969897Z",
           "stars": 38215
+        },
+        {
+          "t": "2026-11-30T12:39:46.820162629Z",
+          "stars": 38294
         }
       ]
     },
@@ -8378,7 +8630,7 @@
       "name": "one-api",
       "description": "LLM API 管理 & 分发系统，支持 OpenAI、Azure、Anthropic Claude、Google Gemini、DeepSeek、字节豆包、ChatGLM、文心一言、讯飞星火、通义千问、360 智脑、腾讯混元等主流模型，统一 API 适配，可用于 key 管理与二次分发。单可执行文件，提供 Docker 镜像，一键部署，开箱即用。LLM API management & key redistribution system, unifying multiple providers under a single API. Single binary, Docker-ready, with an English UI.",
       "language": "JavaScript",
-      "stars": 37465,
+      "stars": 37489,
       "summary": "",
       "type": "guide",
       "topics": [
@@ -8489,6 +8741,10 @@
         {
           "t": "2026-11-23T11:31:06.60969897Z",
           "stars": 37465
+        },
+        {
+          "t": "2026-11-30T12:39:46.820162629Z",
+          "stars": 37489
         }
       ]
     },
@@ -8499,14 +8755,14 @@
       "name": "AstrBot",
       "description": "AI Agent Assistant & development framework that integrates lots of IM platforms, LLMs, plugins and AI feature, and can be your openclaw alternative. ✨",
       "language": "Python",
-      "stars": 47382,
+      "stars": 47766,
       "summary": "",
       "type": "guide",
       "topics": [
         "agent",
         "llm"
       ],
-      "pushed_at": "2026-11-22T03:11:09Z",
+      "pushed_at": "2026-11-30T11:19:49Z",
       "is_stale": false,
       "source": "search",
       "added_at": "2026-06-08T07:24:17.326865975Z",
@@ -8611,6 +8867,10 @@
         {
           "t": "2026-11-23T11:31:06.60969897Z",
           "stars": 47382
+        },
+        {
+          "t": "2026-11-30T12:39:46.820162629Z",
+          "stars": 47766
         }
       ]
     },
@@ -8621,13 +8881,13 @@
       "name": "langgraph",
       "description": "Build resilient agents.",
       "language": "Python",
-      "stars": 45300,
+      "stars": 45618,
       "summary": "",
       "type": "guide",
       "topics": [
         "agent"
       ],
-      "pushed_at": "2026-11-22T00:32:52Z",
+      "pushed_at": "2026-11-29T00:33:12Z",
       "is_stale": false,
       "source": "search",
       "added_at": "2026-06-08T07:24:17.326865975Z",
@@ -8732,6 +8992,10 @@
         {
           "t": "2026-11-23T11:31:06.60969897Z",
           "stars": 45300
+        },
+        {
+          "t": "2026-11-30T12:39:46.820162629Z",
+          "stars": 45618
         }
       ]
     },
@@ -8742,14 +9006,14 @@
       "name": "CopilotKit",
       "description": "The Frontend Stack for Agents & Generative UI. React, Angular, Mobile, Slack, and more.  Makers of the AG-UI Protocol",
       "language": "TypeScript",
-      "stars": 38907,
+      "stars": 39061,
       "summary": "",
       "type": "guide",
       "topics": [
         "agent",
         "ai-coding"
       ],
-      "pushed_at": "2026-11-22T18:41:10Z",
+      "pushed_at": "2026-11-30T12:28:07Z",
       "is_stale": false,
       "source": "search",
       "added_at": "2026-06-08T07:24:17.326865975Z",
@@ -8854,6 +9118,10 @@
         {
           "t": "2026-11-23T11:31:06.60969897Z",
           "stars": 38907
+        },
+        {
+          "t": "2026-11-30T12:39:46.820162629Z",
+          "stars": 39061
         }
       ]
     },
@@ -9109,13 +9377,13 @@
       "name": "PageIndex",
       "description": "📑 PageIndex: Document Index for Vectorless, Reasoning-based RAG",
       "language": "Python",
-      "stars": 40760,
+      "stars": 40850,
       "summary": "",
       "type": "guide",
       "topics": [
         "rag"
       ],
-      "pushed_at": "2026-11-21T09:27:39Z",
+      "pushed_at": "2026-11-30T08:49:34Z",
       "is_stale": false,
       "source": "search",
       "added_at": "2026-06-08T07:24:17.326865975Z",
@@ -9220,6 +9488,10 @@
         {
           "t": "2026-11-23T11:31:06.60969897Z",
           "stars": 40760
+        },
+        {
+          "t": "2026-11-30T12:39:46.820162629Z",
+          "stars": 40850
         }
       ]
     },
@@ -9412,13 +9684,13 @@
       "name": "prompt-optimizer",
       "description": "An AI prompt optimizer for writing better prompts and getting better AI results.",
       "language": "TypeScript",
-      "stars": 42280,
+      "stars": 42836,
       "summary": "",
       "type": "template",
       "topics": [
         "prompt"
       ],
-      "pushed_at": "2026-11-23T06:24:32Z",
+      "pushed_at": "2026-11-28T14:39:20Z",
       "is_stale": false,
       "source": "search",
       "added_at": "2026-06-08T07:24:17.326865975Z",
@@ -9523,6 +9795,10 @@
         {
           "t": "2026-11-23T11:31:06.60969897Z",
           "stars": 42280
+        },
+        {
+          "t": "2026-11-30T12:39:46.820162629Z",
+          "stars": 42836
         }
       ]
     },
@@ -9691,13 +9967,13 @@
       "name": "ai-engineering-from-scratch",
       "description": "Learn AI Engineering! Learn it. Build it. Ship it for others.",
       "language": "Python",
-      "stars": 79901,
+      "stars": 81220,
       "summary": "",
       "type": "tutorial",
       "topics": [
         "other"
       ],
-      "pushed_at": "2026-11-18T10:49:29Z",
+      "pushed_at": "2026-11-30T12:27:52Z",
       "is_stale": false,
       "source": "search",
       "added_at": "2026-06-08T07:24:17.326865975Z",
@@ -9802,6 +10078,10 @@
         {
           "t": "2026-11-23T11:31:06.60969897Z",
           "stars": 79901
+        },
+        {
+          "t": "2026-11-30T12:39:46.820162629Z",
+          "stars": 81220
         }
       ]
     },
@@ -9967,7 +10247,7 @@
       "name": "sglang",
       "description": "SGLang is a high-performance serving framework for large language models and multimodal models.",
       "language": "Python",
-      "stars": 38969,
+      "stars": 39214,
       "summary": "",
       "type": "guide",
       "topics": [
@@ -9975,7 +10255,7 @@
         "infra",
         "llm"
       ],
-      "pushed_at": "2026-11-23T11:25:10Z",
+      "pushed_at": "2026-11-30T12:17:57Z",
       "is_stale": false,
       "source": "search",
       "added_at": "2026-06-08T07:24:17.326865975Z",
@@ -10080,6 +10360,10 @@
         {
           "t": "2026-11-23T11:31:06.60969897Z",
           "stars": 38969
+        },
+        {
+          "t": "2026-11-30T12:39:46.820162629Z",
+          "stars": 39214
         }
       ]
     },
@@ -10159,7 +10443,7 @@
       "name": "langfuse",
       "description": "🪢 Open source AI engineering platform: AI Gateway, agent observability, evals, and prompt/skill management, built on OpenTelemetry. One open platform for every AI call and every agent. Self-host or use Langfuse Cloud.",
       "language": "TypeScript",
-      "stars": 37747,
+      "stars": 38004,
       "summary": "",
       "type": "guide",
       "topics": [
@@ -10168,7 +10452,7 @@
         "prompt",
         "llm"
       ],
-      "pushed_at": "2026-11-23T11:29:52Z",
+      "pushed_at": "2026-11-30T12:38:59Z",
       "is_stale": false,
       "source": "search",
       "added_at": "2026-06-08T07:24:17.326865975Z",
@@ -10273,6 +10557,10 @@
         {
           "t": "2026-11-23T11:31:06.60969897Z",
           "stars": 37747
+        },
+        {
+          "t": "2026-11-30T12:39:46.820162629Z",
+          "stars": 38004
         }
       ]
     },
@@ -10636,13 +10924,13 @@
       "name": "llmfit",
       "description": "Hundreds of models & providers. One command to find what runs on your hardware.",
       "language": "Rust",
-      "stars": 39255,
+      "stars": 39504,
       "summary": "",
       "type": "guide",
       "topics": [
         "llm"
       ],
-      "pushed_at": "2026-11-23T07:18:53Z",
+      "pushed_at": "2026-11-30T07:21:27Z",
       "is_stale": false,
       "source": "search",
       "added_at": "2026-06-08T07:24:17.326865975Z",
@@ -10747,6 +11035,10 @@
         {
           "t": "2026-11-23T11:31:06.60969897Z",
           "stars": 39255
+        },
+        {
+          "t": "2026-11-30T12:39:46.820162629Z",
+          "stars": 39504
         }
       ]
     },
@@ -10757,7 +11049,7 @@
       "name": "last30days-skill",
       "description": "AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web - then synthesizes a grounded summary",
       "language": "Python",
-      "stars": 73096,
+      "stars": 77892,
       "summary": "",
       "type": "guide",
       "topics": [
@@ -10784,6 +11076,10 @@
         {
           "t": "2026-11-23T11:31:06.60969897Z",
           "stars": 73096
+        },
+        {
+          "t": "2026-11-30T12:39:46.820162629Z",
+          "stars": 77892
         }
       ]
     },
@@ -10983,7 +11279,7 @@
       "name": "ponytail",
       "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
       "language": "JavaScript",
-      "stars": 197211,
+      "stars": 201890,
       "summary": "",
       "type": "guide",
       "topics": [
@@ -11086,6 +11382,10 @@
         {
           "t": "2026-11-23T11:31:06.60969897Z",
           "stars": 197211
+        },
+        {
+          "t": "2026-11-30T12:39:46.820162629Z",
+          "stars": 201890
         }
       ]
     },
@@ -11096,7 +11396,7 @@
       "name": "headroom",
       "description": "Compress tool outputs, logs, files, and RAG chunks before they reach the LLM. 20% fewer tokens for coding agents, 60-95% fewer tokens for JSON, same answers. Library, proxy, MCP server.",
       "language": "Python",
-      "stars": 80607,
+      "stars": 81186,
       "summary": "",
       "type": "guide",
       "topics": [
@@ -11104,7 +11404,7 @@
         "infra",
         "llm"
       ],
-      "pushed_at": "2026-11-23T04:49:23Z",
+      "pushed_at": "2026-11-29T20:47:51Z",
       "is_stale": false,
       "source": "search",
       "added_at": "2026-06-22T08:50:09.825501478Z",
@@ -11201,6 +11501,10 @@
         {
           "t": "2026-11-23T11:31:06.60969897Z",
           "stars": 80607
+        },
+        {
+          "t": "2026-11-30T12:39:46.820162629Z",
+          "stars": 81186
         }
       ]
     },
@@ -11437,13 +11741,13 @@
       "name": "Vibe-Trading",
       "description": "\"Vibe-Trading: Your Personal Trading Agent\"",
       "language": "Python",
-      "stars": 38724,
+      "stars": 39353,
       "summary": "",
       "type": "guide",
       "topics": [
         "agent"
       ],
-      "pushed_at": "2026-11-22T16:34:10Z",
+      "pushed_at": "2026-11-30T11:26:05Z",
       "is_stale": false,
       "source": "trending",
       "added_at": "2026-06-29T07:22:35.919236173Z",
@@ -11524,6 +11828,10 @@
         {
           "t": "2026-11-23T11:31:06.60969897Z",
           "stars": 38724
+        },
+        {
+          "t": "2026-11-30T12:39:46.820162629Z",
+          "stars": 39353
         }
       ]
     },
@@ -12141,13 +12449,13 @@
       "name": "ai-agent-book",
       "description": "《深入理解 AI Agent：设计原理与工程实践》（李博杰 著）开源主仓库：全书正文、编译版 PDF 与按章配套代码",
       "language": "Python",
-      "stars": 59492,
+      "stars": 60393,
       "summary": "",
       "type": "guide",
       "topics": [
         "agent"
       ],
-      "pushed_at": "2026-11-23T09:52:34Z",
+      "pushed_at": "2026-11-29T10:59:03Z",
       "is_stale": false,
       "source": "trending",
       "added_at": "2026-07-20T06:00:17.937109802Z",
@@ -12224,6 +12532,10 @@
         {
           "t": "2026-11-23T11:31:06.60969897Z",
           "stars": 59492
+        },
+        {
+          "t": "2026-11-30T12:39:46.820162629Z",
+          "stars": 60393
         }
       ]
     },
@@ -12464,14 +12776,14 @@
       "name": "airllm",
       "description": "AirLLM 2.8T LLM inference with single 4GB GPU",
       "language": "Jupyter Notebook",
-      "stars": 43051,
+      "stars": 43686,
       "summary": "",
       "type": "guide",
       "topics": [
         "infra",
         "llm"
       ],
-      "pushed_at": "2026-11-23T06:19:24Z",
+      "pushed_at": "2026-11-30T06:19:21Z",
       "is_stale": false,
       "source": "trending",
       "added_at": "2026-07-20T06:00:17.937109802Z",
@@ -12548,6 +12860,10 @@
         {
           "t": "2026-11-23T11:31:06.60969897Z",
           "stars": 43051
+        },
+        {
+          "t": "2026-11-30T12:39:46.820162629Z",
+          "stars": 43686
         }
       ]
     },
@@ -12583,13 +12899,13 @@
       "name": "graphify",
       "description": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph. A /graphify skill for Claude Code, Cursor, Codex, and Gemini CLI: local deterministic AST parsing, every edge explained, no vector store.",
       "language": "Python",
-      "stars": 152267,
+      "stars": 155243,
       "summary": "",
       "type": "guide",
       "topics": [
         "rag"
       ],
-      "pushed_at": "2026-11-23T00:39:23Z",
+      "pushed_at": "2026-11-28T20:36:44Z",
       "is_stale": false,
       "source": "search",
       "added_at": "2026-07-27T06:17:53.770210603Z",
@@ -12666,6 +12982,10 @@
         {
           "t": "2026-11-23T11:31:06.60969897Z",
           "stars": 152267
+        },
+        {
+          "t": "2026-11-30T12:39:46.820162629Z",
+          "stars": 155243
         }
       ]
     },
@@ -12759,14 +13079,14 @@
       "name": "open-code-review",
       "description": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
       "language": "Go",
-      "stars": 55559,
+      "stars": 57379,
       "summary": "",
       "type": "guide",
       "topics": [
         "agent",
         "llm"
       ],
-      "pushed_at": "2026-11-23T03:49:55Z",
+      "pushed_at": "2026-11-30T11:04:28Z",
       "is_stale": false,
       "source": "trending",
       "added_at": "2026-07-27T06:17:53.770210603Z",
@@ -12819,6 +13139,10 @@
         {
           "t": "2026-11-23T11:31:06.60969897Z",
           "stars": 55559
+        },
+        {
+          "t": "2026-11-30T12:39:46.820162629Z",
+          "stars": 57379
         }
       ]
     },
@@ -13359,13 +13683,13 @@
       "name": "openhuman",
       "description": "The fastest, cheapest, most efficient open-source agent harness. Run more than 500 agents on a $10 VPS.",
       "language": "Rust",
-      "stars": 42823,
+      "stars": 42958,
       "summary": "",
       "type": "guide",
       "topics": [
         "agent"
       ],
-      "pushed_at": "2026-11-23T08:32:03Z",
+      "pushed_at": "2026-11-24T07:12:14Z",
       "is_stale": false,
       "source": "trending",
       "added_at": "2026-08-24T03:45:24.304688709Z",
@@ -13422,6 +13746,10 @@
         {
           "t": "2026-11-23T11:31:06.60969897Z",
           "stars": 42823
+        },
+        {
+          "t": "2026-11-30T12:39:46.820162629Z",
+          "stars": 42958
         }
       ]
     },
@@ -13492,13 +13820,13 @@
       "name": "book-to-skill",
       "description": "Turn any technical book PDF into a Claude Code skill — ready to study, reference, and use while you work.",
       "language": "Python",
-      "stars": 38826,
+      "stars": 39346,
       "summary": "",
       "type": "guide",
       "topics": [
         "other"
       ],
-      "pushed_at": "2026-11-22T21:22:39Z",
+      "pushed_at": "2026-11-29T21:22:30Z",
       "is_stale": false,
       "source": "trending",
       "added_at": "2026-08-24T03:45:24.304688709Z",
@@ -13543,6 +13871,10 @@
         {
           "t": "2026-11-23T11:31:06.60969897Z",
           "stars": 38826
+        },
+        {
+          "t": "2026-11-30T12:39:46.820162629Z",
+          "stars": 39346
         }
       ]
     },
@@ -13663,15 +13995,15 @@
       "url": "https://github.com/tt-a1i/archify",
       "owner": "tt-a1i",
       "name": "archify",
-      "description": "Turn any idea, plan, or codebase into a beautiful interactive diagram. An agent skill for Claude Code, Codex, and more.",
+      "description": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.",
       "language": "JavaScript",
-      "stars": 98947,
+      "stars": 101643,
       "summary": "",
       "type": "guide",
       "topics": [
         "agent"
       ],
-      "pushed_at": "2026-11-23T05:21:17Z",
+      "pushed_at": "2026-11-30T05:22:03Z",
       "is_stale": false,
       "source": "trending",
       "added_at": "2026-08-31T09:05:04.05721702Z",
@@ -13712,6 +14044,10 @@
         {
           "t": "2026-11-23T11:31:06.60969897Z",
           "stars": 98947
+        },
+        {
+          "t": "2026-11-30T12:39:46.820162629Z",
+          "stars": 101643
         }
       ]
     },
@@ -13722,13 +14058,13 @@
       "name": "heretic",
       "description": "Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more",
       "language": "Python",
-      "stars": 42726,
+      "stars": 44010,
       "summary": "",
       "type": "guide",
       "topics": [
         "llm"
       ],
-      "pushed_at": "2026-11-19T18:55:26Z",
+      "pushed_at": "2026-11-28T10:32:25Z",
       "is_stale": false,
       "source": "trending",
       "added_at": "2026-08-31T09:05:04.05721702Z",
@@ -13765,6 +14101,10 @@
         {
           "t": "2026-11-23T11:31:06.60969897Z",
           "stars": 42726
+        },
+        {
+          "t": "2026-11-30T12:39:46.820162629Z",
+          "stars": 44010
         }
       ]
     },
@@ -13775,13 +14115,13 @@
       "name": "freellmapi",
       "description": "10.1 billion tokens per month. 87 free LLM providers. 1,313 free model endpoints. All behind one /v1 endpoint, plus any custom OpenAI-compatible endpoint. Smart routing, automatic failover, encrypted keys. Personal experimentation only.",
       "language": "TypeScript",
-      "stars": 56957,
+      "stars": 60470,
       "summary": "",
       "type": "guide",
       "topics": [
         "llm"
       ],
-      "pushed_at": "2026-11-23T10:35:24Z",
+      "pushed_at": "2026-11-29T19:47:16Z",
       "is_stale": false,
       "source": "trending",
       "added_at": "2026-08-31T09:05:04.05721702Z",
@@ -13814,6 +14154,10 @@
         {
           "t": "2026-11-23T11:31:06.60969897Z",
           "stars": 56957
+        },
+        {
+          "t": "2026-11-30T12:39:46.820162629Z",
+          "stars": 60470
         }
       ]
     },
@@ -13875,14 +14219,14 @@
       "name": "quivr",
       "description": "An open-source engine that turns continuous content streams into search and monitoring. Durable ingestion, hybrid search, alerts, and plugins for formats, models and business rules.",
       "language": "Go",
-      "stars": 39654,
+      "stars": 39666,
       "summary": "",
       "type": "guide",
       "topics": [
         "rag",
         "llm"
       ],
-      "pushed_at": "2026-11-23T08:20:49Z",
+      "pushed_at": "2026-11-30T12:39:33Z",
       "is_stale": false,
       "source": "search",
       "added_at": "2026-09-07T07:41:53.936424133Z",
@@ -13935,6 +14279,10 @@
         {
           "t": "2026-11-23T11:31:06.60969897Z",
           "stars": 39654
+        },
+        {
+          "t": "2026-11-30T12:39:46.820162629Z",
+          "stars": 39666
         }
       ]
     },
@@ -13945,7 +14293,7 @@
       "name": "diagram-design",
       "description": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 52 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.",
       "language": "HTML",
-      "stars": 70642,
+      "stars": 75883,
       "summary": "",
       "type": "guide",
       "topics": [
@@ -13968,6 +14316,10 @@
         {
           "t": "2026-11-23T11:31:06.60969897Z",
           "stars": 70642
+        },
+        {
+          "t": "2026-11-30T12:39:46.820162629Z",
+          "stars": 75883
         }
       ]
     },
@@ -14008,7 +14360,7 @@
       "name": "humanizer",
       "description": "Agent skill that removes signs of AI-generated writing from text",
       "language": "Python",
-      "stars": 72551,
+      "stars": 75244,
       "summary": "",
       "type": "guide",
       "topics": [
@@ -14059,6 +14411,10 @@
         {
           "t": "2026-11-23T11:31:06.60969897Z",
           "stars": 72551
+        },
+        {
+          "t": "2026-11-30T12:39:46.820162629Z",
+          "stars": 75244
         }
       ]
     },
@@ -14322,14 +14678,14 @@
       "name": "oh-my-pi",
       "description": "⌥ Coding agent with the IDE wired in. Built by Stencil Labs.",
       "language": "TypeScript",
-      "stars": 39710,
+      "stars": 40206,
       "summary": "",
       "type": "guide",
       "topics": [
         "agent",
         "ai-coding"
       ],
-      "pushed_at": "2026-11-23T10:56:17Z",
+      "pushed_at": "2026-11-30T12:16:50Z",
       "is_stale": false,
       "source": "search",
       "added_at": "2026-09-21T08:22:34.632407223Z",
@@ -14374,6 +14730,10 @@
         {
           "t": "2026-11-23T11:31:06.60969897Z",
           "stars": 39710
+        },
+        {
+          "t": "2026-11-30T12:39:46.820162629Z",
+          "stars": 40206
         }
       ]
     },
@@ -14513,14 +14873,14 @@
       "name": "paperclip",
       "description": "The open-source app everyone uses to manage agents at work",
       "language": "TypeScript",
-      "stars": 116139,
+      "stars": 118351,
       "summary": "",
       "type": "guide",
       "topics": [
         "agent",
         "multimodal"
       ],
-      "pushed_at": "2026-11-23T10:33:50Z",
+      "pushed_at": "2026-11-30T10:17:01Z",
       "is_stale": false,
       "source": "trending",
       "added_at": "2026-09-28T09:08:26.322653266Z",
@@ -14553,6 +14913,10 @@
         {
           "t": "2026-11-23T11:31:06.60969897Z",
           "stars": 116139
+        },
+        {
+          "t": "2026-11-30T12:39:46.820162629Z",
+          "stars": 118351
         }
       ]
     },
@@ -14642,13 +15006,13 @@
       "name": "firecrawl",
       "description": "Knowledge infrastructure to make your agents smarter. Search, scrape and access 550+ data providers through one API.",
       "language": "TypeScript",
-      "stars": 207433,
+      "stars": 213377,
       "summary": "",
       "type": "guide",
       "topics": [
         "agent"
       ],
-      "pushed_at": "2026-11-23T06:53:37Z",
+      "pushed_at": "2026-11-30T09:53:27Z",
       "is_stale": false,
       "source": "search",
       "added_at": "2026-10-05T09:49:47.415539009Z",
@@ -14685,6 +15049,10 @@
         {
           "t": "2026-11-23T11:31:06.60969897Z",
           "stars": 207433
+        },
+        {
+          "t": "2026-11-30T12:39:46.820162629Z",
+          "stars": 213377
         }
       ]
     },
@@ -14858,7 +15226,7 @@
       "name": "serviette",
       "description": "A no-code RAG server that keeps answers in sync with your documents. Works with 8 vector databases. Built on Pathway.",
       "language": "Python",
-      "stars": 58680,
+      "stars": 58662,
       "summary": "",
       "type": "guide",
       "topics": [
@@ -14893,6 +15261,10 @@
         {
           "t": "2026-11-23T11:31:06.60969897Z",
           "stars": 58680
+        },
+        {
+          "t": "2026-11-30T12:39:46.820162629Z",
+          "stars": 58662
         }
       ]
     },
@@ -14903,13 +15275,13 @@
       "name": "next-ai-draw-io",
       "description": "Draw and edit draw.io diagrams by chatting with an AI. Web app, desktop app, and an MCP server for Claude Code, Cursor, Codex and VS Code.",
       "language": "TypeScript",
-      "stars": 37141,
+      "stars": 37258,
       "summary": "",
       "type": "guide",
       "topics": [
         "other"
       ],
-      "pushed_at": "2026-11-23T02:43:41Z",
+      "pushed_at": "2026-11-30T02:04:30Z",
       "is_stale": false,
       "source": "search",
       "added_at": "2026-10-19T08:17:16.723242777Z",
@@ -14938,6 +15310,10 @@
         {
           "t": "2026-11-23T11:31:06.60969897Z",
           "stars": 37141
+        },
+        {
+          "t": "2026-11-30T12:39:46.820162629Z",
+          "stars": 37258
         }
       ]
     },
@@ -15074,7 +15450,7 @@
       "name": "CLI-Anything",
       "description": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/",
       "language": "Python",
-      "stars": 63159,
+      "stars": 68560,
       "summary": "",
       "type": "guide",
       "topics": [
@@ -15093,6 +15469,10 @@
         {
           "t": "2026-11-23T11:31:06.60969897Z",
           "stars": 63159
+        },
+        {
+          "t": "2026-11-30T12:39:46.820162629Z",
+          "stars": 68560
         }
       ]
     },
@@ -15154,7 +15534,7 @@
       "name": "WeKnora",
       "description": "Open-source LLM knowledge platform: turn raw documents into a queryable RAG, an autonomous reasoning agent, and a self-maintaining Wiki.",
       "language": "Go",
-      "stars": 38074,
+      "stars": 38505,
       "summary": "",
       "type": "guide",
       "topics": [
@@ -15162,7 +15542,7 @@
         "rag",
         "llm"
       ],
-      "pushed_at": "2026-11-23T08:56:21Z",
+      "pushed_at": "2026-11-30T06:27:41Z",
       "is_stale": false,
       "source": "search",
       "added_at": "2026-11-02T10:18:10.792183151Z",
@@ -15183,6 +15563,10 @@
         {
           "t": "2026-11-23T11:31:06.60969897Z",
           "stars": 38074
+        },
+        {
+          "t": "2026-11-30T12:39:46.820162629Z",
+          "stars": 38505
         }
       ]
     },
@@ -15417,16 +15801,16 @@
       "url": "https://github.com/codewhale-hq/Codewhale",
       "owner": "codewhale-hq",
       "name": "Codewhale",
-      "description": "An open-source coding agent for your terminal, written in Rust. It works with any model, can split one task across several agents, and every line of it is yours to read.",
+      "description": "Open-source Rust coding agent for terminal, web, and desktop. Any model, multi-agent fleets, MCP & plugins, OS sandboxing, and session receipts.",
       "language": "Rust",
-      "stars": 41193,
+      "stars": 41219,
       "summary": "",
       "type": "guide",
       "topics": [
         "agent",
         "ai-coding"
       ],
-      "pushed_at": "2026-11-23T11:19:01Z",
+      "pushed_at": "2026-11-30T12:17:40Z",
       "is_stale": false,
       "source": "search",
       "added_at": "2026-11-16T10:22:41.870940681Z",
@@ -15439,6 +15823,10 @@
         {
           "t": "2026-11-23T11:31:06.60969897Z",
           "stars": 41193
+        },
+        {
+          "t": "2026-11-30T12:39:46.820162629Z",
+          "stars": 41219
         }
       ]
     },
@@ -15447,15 +15835,15 @@
       "url": "https://github.com/yetone/magpie",
       "owner": "yetone",
       "name": "magpie",
-      "description": "Every agent's model. One place. Codex on DeepSeek, Claude Code on Kimi, from the menu bar.",
+      "description": "Pool every plan you pay for — Claude, ChatGPT, Copilot, GLM Coding Plan, Kimi Code and more — and use them in any agent: Claude Code, Codex, Claude Desktop… When one runs out, the next takes over.",
       "language": "Go",
-      "stars": 40330,
+      "stars": 43554,
       "summary": "",
       "type": "guide",
       "topics": [
         "agent"
       ],
-      "pushed_at": "2026-11-23T11:02:11Z",
+      "pushed_at": "2026-11-30T12:35:02Z",
       "is_stale": false,
       "source": "search",
       "added_at": "2026-11-16T10:22:41.870940681Z",
@@ -15468,6 +15856,10 @@
         {
           "t": "2026-11-23T11:31:06.60969897Z",
           "stars": 40330
+        },
+        {
+          "t": "2026-11-30T12:39:46.820162629Z",
+          "stars": 43554
         }
       ]
     },
@@ -15503,7 +15895,7 @@
       "name": "stitch-skills",
       "description": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
       "language": "TypeScript",
-      "stars": 12094,
+      "stars": 14647,
       "summary": "",
       "type": "guide",
       "topics": [
@@ -15523,6 +15915,10 @@
         {
           "t": "2026-11-23T11:31:06.60969897Z",
           "stars": 12094
+        },
+        {
+          "t": "2026-11-30T12:39:46.820162629Z",
+          "stars": 14647
         }
       ]
     },
@@ -15632,9 +16028,9 @@
       "url": "https://github.com/elementalsouls/Claude-BugHunter",
       "owner": "elementalsouls",
       "name": "Claude-BugHunter",
-      "description": "A Claude Code skill bundle for bug hunting and external red-team work - 82 skills, 15 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
+      "description": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
       "language": "Python",
-      "stars": 18764,
+      "stars": 29405,
       "summary": "",
       "type": "guide",
       "topics": [
@@ -15654,6 +16050,10 @@
         {
           "t": "2026-11-23T11:31:06.60969897Z",
           "stars": 18764
+        },
+        {
+          "t": "2026-11-30T12:39:46.820162629Z",
+          "stars": 29405
         }
       ]
     },
@@ -15741,7 +16141,7 @@
       "name": "superpowers",
       "description": "An agentic skills framework & software development methodology that works.",
       "language": "Shell",
-      "stars": 324575,
+      "stars": 330340,
       "summary": "",
       "type": "guide",
       "topics": [
@@ -15756,6 +16156,10 @@
         {
           "t": "2026-11-23T11:31:06.60969897Z",
           "stars": 324575
+        },
+        {
+          "t": "2026-11-30T12:39:46.820162629Z",
+          "stars": 330340
         }
       ]
     },
@@ -15766,7 +16170,7 @@
       "name": "openvino",
       "description": "OpenVINO™ is an open source toolkit for optimizing and deploying AI inference",
       "language": "C++",
-      "stars": 12190,
+      "stars": 13233,
       "summary": "",
       "type": "guide",
       "topics": [
@@ -15781,6 +16185,10 @@
         {
           "t": "2026-11-23T11:31:06.60969897Z",
           "stars": 12190
+        },
+        {
+          "t": "2026-11-30T12:39:46.820162629Z",
+          "stars": 13233
         }
       ]
     },
@@ -15789,9 +16197,9 @@
       "url": "https://github.com/mjmirza/app-store-compliance",
       "owner": "mjmirza",
       "name": "app-store-compliance",
-      "description": "Avoid common App Store and Google Play rejections. Open playbook and pre-submission guard with 124 documented rejection patterns and fixes, privacy manifest and Data safety checks, 112 tracked deadlines (EU AI Act, DSA, COPPA, age laws), and a skill for AI coding agents.",
+      "description": "Avoid common App Store and Google Play rejections. Open playbook and pre-submission guard with 128 documented rejection patterns and fixes, privacy manifest and Data safety checks, 117 tracked deadlines (EU AI Act, DSA, COPPA, age laws), and a skill for AI coding agents.",
       "language": "Shell",
-      "stars": 4428,
+      "stars": 9463,
       "summary": "",
       "type": "guide",
       "topics": [
@@ -15807,6 +16215,10 @@
         {
           "t": "2026-11-23T11:31:06.60969897Z",
           "stars": 4428
+        },
+        {
+          "t": "2026-11-30T12:39:46.820162629Z",
+          "stars": 9463
         }
       ]
     },
@@ -15817,7 +16229,7 @@
       "name": "opensre",
       "description": "The open-source agent for CI/CD reliability.",
       "language": "Python",
-      "stars": 14605,
+      "stars": 16864,
       "summary": "",
       "type": "guide",
       "topics": [
@@ -15832,6 +16244,10 @@
         {
           "t": "2026-11-23T11:31:06.60969897Z",
           "stars": 14605
+        },
+        {
+          "t": "2026-11-30T12:39:46.820162629Z",
+          "stars": 16864
         }
       ]
     },
@@ -15840,9 +16256,9 @@
       "url": "https://github.com/zhouxiaoka/autoclip",
       "owner": "zhouxiaoka",
       "name": "autoclip",
-      "description": "AutoClip｜一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。Open-source AI video clipping & content repurposing.",
+      "description": "AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。",
       "language": "Python",
-      "stars": 14032,
+      "stars": 19141,
       "summary": "",
       "type": "guide",
       "topics": [
@@ -15857,6 +16273,10 @@
         {
           "t": "2026-11-23T11:31:06.60969897Z",
           "stars": 14032
+        },
+        {
+          "t": "2026-11-30T12:39:46.820162629Z",
+          "stars": 19141
         }
       ]
     }
